@@ -39,4 +39,4 @@ require (
 	google.golang.org/protobuf v1.36.12 // indirect
 )
 
-replace github.com/libdns/hostinger => github.com/pbergman/provider-helper v0.0.0-20261204100132-f9921618e1b6
+replace github.com/libdns/hostinger => github.com/pbergman/provider-helper v0.0.0-20261209110419-c5b4817e0fe4

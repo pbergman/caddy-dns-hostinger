@@ -34,8 +34,8 @@ github.com/pandatix/go-abnf v0.5.5 h1:EXex5KkRQx4Dm6GnpAcQnIMBs9KiK0uf8p/wq+4t9P
 github.com/pandatix/go-abnf v0.5.5/go.mod h1:AE0KD3/VNoCjGzc1gqetRKshbI4SYErXQ/8kPenR5mc=
 github.com/pbergman/provider v1.1.1 h1:6M/Dw+lcUvIpszGK2VKOcpKD08D7ptb1iDCLrNo1QY0=
 github.com/pbergman/provider v1.1.1/go.mod h1:g1TbkwPsOBLcdsVRBNrm+nUq5LsA9rn77rjUAVEMXw0=
-github.com/pbergman/provider-helper v0.0.0-20261204100132-f9921618e1b6 h1:O7MU5js0K3ag0dYXS2n9HhpWhVQxf/KHL0UKJ9Nw1kw=
-github.com/pbergman/provider-helper v0.0.0-20261204100132-f9921618e1b6/go.mod h1:ZFNcs8nvwFA5m2awzLWxXhYSkgQwPp6wZReVpbG0gJQ=
+github.com/pbergman/provider-helper v0.0.0-20261209110419-c5b4817e0fe4 h1:QaCyJP7aA8Tmy7n9oG+qCzXCey/Aw8qeexa/KKZHDuE=
+github.com/pbergman/provider-helper v0.0.0-20261209110419-c5b4817e0fe4/go.mod h1:ZFNcs8nvwFA5m2awzLWxXhYSkgQwPp6wZReVpbG0gJQ=
 github.com/prometheus/client_golang v1.25.0 h1:cDtW1TcFsMi1RJc8khwCKB4VhzwV04aKqbYtNOXuiK0=
 github.com/prometheus/client_golang v1.25.0/go.mod h1:j2X/4/kaQHLPnmyEU8zjmkndo1T317VpCIQEml8LTKk=
 github.com/prometheus/client_model v0.6.3 h1:O0jaTVAYNxTHYInEPFJt5I3+sN8zqBtVMPTB1qyxiEo=
