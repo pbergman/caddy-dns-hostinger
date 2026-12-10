@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/caddyserver/caddy/v2 v2.11.9
 	github.com/libdns/hostinger v0.0.0-00010101000000-000000000000
-	github.com/pbergman/provider v1.1.1
+	github.com/pbergman/libdns-provider v0.1.1
 	go.uber.org/zap v1.28.0
 )
 
@@ -21,6 +21,7 @@ require (
 	github.com/miekg/dns v1.1.74 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
 	github.com/pandatix/go-abnf v0.5.5 // indirect
+	github.com/pbergman/http-client-utils v0.2.0 // indirect
 	github.com/prometheus/client_golang v1.25.0 // indirect
 	github.com/prometheus/client_model v0.6.3 // indirect
 	github.com/prometheus/common v0.74.0 // indirect
@@ -39,4 +40,4 @@ require (
 	google.golang.org/protobuf v1.36.12 // indirect
 )
 
-replace github.com/libdns/hostinger => github.com/pbergman/provider-helper v0.0.0-20261209110419-c5b4817e0fe4
+replace github.com/libdns/hostinger => github.com/pbergman/provider-helper v0.0.0-20261210144056-168e1657ef2f

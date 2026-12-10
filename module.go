@@ -6,7 +6,7 @@ import (
 	"github.com/caddyserver/caddy/v2"
 	"github.com/caddyserver/caddy/v2/caddyconfig/caddyfile"
 	"github.com/libdns/hostinger"
-	"github.com/pbergman/provider"
+	"github.com/pbergman/libdns-provider"
 	"go.uber.org/zap"
 )
 
@@ -40,9 +40,12 @@ func (p *Provider) Provision(ctx caddy.Context) error {
 // UnmarshalCaddyfile sets up the DNS provider from Caddyfile tokens. Syntax:
 //
 //		providername [<api_token>] {
-//	      api_token 	<api token>
-//	      user_agent 	<custom useragent>
-//	      debug_level 	<debug level for client 0, 1, 2 or 3>
+//	      	api_token 			<api token>
+//	      	user_agent 			<custom useragent>
+//	      	debug_level 		<debug level for client 0, 1, 2 or 3>
+//			retry_codes			<http status codes on which we should do a retry>
+//			max_attempts		<max reties before failing>
+//			user_agent			<custom user agent>
 //		}
 func (p *Provider) UnmarshalCaddyfile(d *caddyfile.Dispenser) error {
 	for d.Next() {
@@ -69,6 +72,37 @@ func (p *Provider) UnmarshalCaddyfile(d *caddyfile.Dispenser) error {
 
 				if d.NextArg() {
 					return d.ArgErr()
+				}
+
+			case "max_attempts":
+
+				if d.NextArg() {
+
+					val, err := strconv.Atoi(d.Val())
+
+					if err != nil {
+						return d.Errf("failed to parse max attempts: %v", err)
+					}
+
+					p.Provider.MaxAttempts = val
+				}
+
+				if d.NextArg() {
+					return d.ArgErr()
+				}
+
+			case "retry_codes":
+
+				p.Provider.RetryCodes = make([]int, 0)
+
+				for d.NextArg() {
+					val, err := strconv.Atoi(d.Val())
+
+					if err != nil {
+						return d.Errf("failed to parse max attempts: %v", err)
+					}
+
+					p.Provider.RetryCodes = append(p.Provider.RetryCodes, val)
 				}
 
 			case "user_agent":
