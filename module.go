@@ -6,7 +6,7 @@ import (
 	"github.com/caddyserver/caddy/v2"
 	"github.com/caddyserver/caddy/v2/caddyconfig/caddyfile"
 	"github.com/libdns/hostinger"
-	"github.com/pbergman/http-client-utils"
+	clientutils "github.com/pbergman/http-client-utils"
 	"go.uber.org/zap"
 )
 
